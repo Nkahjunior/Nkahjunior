@@ -1,16 +1,18 @@
-## Hi there 👋
+# Paul Levi NKAH
 
-<!--
-**Nkahjunior/Nkahjunior** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ingénieur biomédical, étudiant en Master 2 Ingénierie Biomédicale (IBIOM) à l'Université de Rouen Normandie.
 
-Here are some ideas to get you started:
+## Domaines
+- Qualité et affaires réglementaires des dispositifs médicaux
+- Maintenance des équipements biomédicaux
+- Intelligence artificielle en imagerie médicale
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projets
+- Détection de la pneumonie sur radiographies thoraciques par deep learning (projet TER de Master 2)
+- IA générative en imagerie médicale : étude des GAN, VAE et modèles de diffusion à partir de la littérature (Master 1)
+
+## Outils
+Python, Google Colab, MATLAB
+
+## Contact
+[LinkedIn](https://www.linkedin.com/in/paul-levi-nkah/)
